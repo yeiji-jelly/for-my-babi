@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Babi 🤍</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; overflow-x:hidden;
+  background:linear-gradient(145deg,#fff,#fff7fa);
+  color:#5d4a50; font-family:Georgia,"Times New Roman",serif;
+}
+.stage{
+  min-height:100vh; display:flex; align-items:center; justify-content:center;
+  padding:28px 18px; position:relative;
+}
+.envelope-wrap{display:flex;flex-direction:column;align-items:center;gap:20px}
+.envelope{
+  width:min(340px,84vw); height:225px; position:relative; cursor:pointer;
+  filter:drop-shadow(0 15px 22px rgba(100,70,80,.16));
+  perspective:900px;
+}
+.env-body{
+  position:absolute; inset:0; background:#fff; border:1px solid #eadde2;
+  border-radius:10px; overflow:hidden;
+}
+.env-body:before,.env-body:after{
+  content:""; position:absolute; bottom:0; width:52%; height:100%;
+  background:#fffafb;
+}
+.env-body:before{left:0;clip-path:polygon(0 100%,100% 100%,0 0)}
+.env-body:after{right:0;clip-path:polygon(0 100%,100% 0,100% 100%)}
+.flap{
+  position:absolute; z-index:3; top:0; left:0; width:100%; height:58%;
+  background:#fff; border:1px solid #eadde2; transform-origin:top;
+  clip-path:polygon(0 0,100% 0,50% 100%);
+  transition:transform 1s cubic-bezier(.2,.8,.2,1);
+}
+.envelope.open .flap{transform:rotateX(180deg)}
+.seal{
+  position:absolute; z-index:4; left:50%; top:54%; transform:translate(-50%,-50%);
+  width:48px;height:48px;border-radius:50%; background:#f4dce4;
+  display:grid;place-items:center;color:#9a6578;font-size:22px;
+  transition:opacity .4s;
+}
+.envelope.open .seal{opacity:0}
+.open-btn{
+  border:0; border-radius:999px; padding:12px 28px; cursor:pointer;
+  background:#f1d9e2;color:#795767;font-size:16px;font-family:inherit;
+  box-shadow:0 6px 16px rgba(120,80,100,.14);
+}
+.hint{font-size:14px;color:#9a858d}
+.letter{
+  display:none; max-width:720px; width:100%; background:rgba(255,255,255,.92);
+  border:1px solid #eee0e5; border-radius:20px; padding:34px 28px;
+  box-shadow:0 18px 45px rgba(100,70,80,.12);
+  animation:fadeIn 1.2s ease;
+}
+.letter h1{text-align:center;font-weight:normal;font-size:28px;color:#8b6070;margin:0 0 25px}
+.text{font-size:17px;line-height:1.85;white-space:pre-line}
+.kisses{
+  margin-top:30px;text-align:center;color:#8b6070;font-size:18px;line-height:2.1;
+}
+.kiss{display:inline-block;animation:pop .45s both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.4) translateY(8px)}to{opacity:1;transform:scale(1)}}
+.heart{position:fixed;pointer-events:none;opacity:.35;font-size:18px;animation:float 7s linear infinite}
+@keyframes float{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="envelope-wrap" id="intro">
+    <div class="envelope" id="envelope" role="button" aria-label="Open letter">
+      <div class="env-body"></div><div class="flap"></div><div class="seal">🤍</div>
+    </div>
+    <button class="open-btn" id="openBtn">Open my letter 💌</button>
+    <div class="hint">for my one and only babi 🤍</div>
+  </div>
+  <article class="letter" id="letter">
+    <h1>Happy 10th Monthsarry, Babi 🤍</h1>
+    <div class="text">Hi baby, happy happy 10th monthsarry to us po! finally poo two numbers nata and as you've said ako na ang pinakataas na ka rs nimo, and happy ko ana po, super. i hope many months pa atong maabot bab and i hope kada problem nato po is ma solve nato basta naa lay patience. i know po sakong self na kung magka problem ta, I'm still avoidant po, akoa najud ning coping mechanism babi but even ingana po still gina improve nako akong self. naa na guro ta sa stage where lawm na atong connection po that's why it feels like this, na maka think ta nganong dita ingani before. I know makamingaw pero it's worth it po, mabag o man ang tanan, ikaw lang gihapon po. happy ko na medyo nangulila, I know dapat happy rako po pero lately man gud sga nahitabo, daghan kog gi think. but don't worry babi, worth it ra ni tanan hehe. naa tay challenges na dita ma ready po pero na amaze lng gihapon ko ug unsa ka mo sabot nako ug unsa ka mo paubos ma fix lang ta, haha I'm so cruel to you po, you don't know guilty pud ko po but I love youu and I'm more inlove when masulbad ang problema nato po. daghan na kaykog experience sa imo poo I didn't know na ikaw akong plot twist. kalipay, kasakit, kaguol, kamingaw HAHAHAHAHHA tanan sa imo nako naagian. and syempre ang genuine love, ikaw jud ang nagpasoft sakong heart po, ikaw pud ang nagpa realize nako na no need maging independent sa akong self because I deserve someone who gives me happiness too. na maka pa realize nako na I have someone na maduolan nako because I don't deserve na sa tanang day, is magpaka independent ko. thankyou po kay naa ka, akong maka uban, bahalag maka away usahay pero mao mn jud na behind sa strong na rs. and sa tanan nakong na experience, tanan kalipay ug kaguol, you're still the one that i love. so that's all babi, thankyou for 10months of love, i lovee youu my one and only babi😚🤍</div>
+    <div class="kisses"><strong>here's 10 kiss for 10months with you!🤍</strong><br><br>
+      <span class="kiss">mwaaaa 😚</span> <span class="kiss">mwaaaa 😚</span>
+      <span class="kiss">mwaaaa 😚</span> <span class="kiss">mwaaaa 😚</span>
+      <span class="kiss">mwaaaa 😚</span> <span class="kiss">mwaaaa 😚</span>
+      <span class="kiss">mwaaaa 😚</span> <span class="kiss">mwaaaa 😚</span>
+      <span class="kiss">mwaaaa 😚</span> <span class="kiss">mwaaaa 😚</span>
+    </div>
+  </article>
+</div>
+<audio id="music" src="background_music.mp3" preload="auto"></audio>
+<script>
+const envelope=document.getElementById('envelope'), btn=document.getElementById('openBtn');
+const intro=document.getElementById('intro'), letter=document.getElementById('letter'), music=document.getElementById('music');
+function openLetter(){
+  envelope.classList.add('open');
+  music.currentTime=0; music.play().catch(()=>{});
+  setTimeout(()=>{intro.style.display='none';letter.style.display='block';window.scrollTo({top:0,behavior:'smooth'});},950);
+}
+btn.addEventListener('click',openLetter); envelope.addEventListener('click',openLetter);
+for(let i=0;i<12;i++){
+  const h=document.createElement('div');h.className='heart';h.textContent='♡';
+  h.style.left=Math.random()*100+'vw';h.style.animationDelay=(-Math.random()*7)+'s';
+  h.style.fontSize=(12+Math.random()*16)+'px';document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
